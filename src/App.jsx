@@ -661,7 +661,7 @@ export default function ScienceQuiz() {
     <div className="min-h-screen bg-gray-900 text-gray-100 flex flex-col items-center p-4 md:p-10">
       <header className="mb-10 text-center">
         <h1 className="text-3xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
-          UPSC Sci-Tech Focus 2026
+          UPSC IR 2026
         </h1>
         <p className="text-gray-400 mt-2">Question {currentIndex + 1} of {questions.length}</p>
       </header>
